@@ -1,5 +1,7 @@
 # Contributing
 
+This repository is a personal profile and documentation repo. Fixes for typos, broken links, and factual errors are welcome. Content changes about the owner's experience are made by the owner only.
+
 Thanks for helping out. By participating you agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Workflow

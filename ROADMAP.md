@@ -4,15 +4,17 @@ Plans can change. Open an issue to suggest or discuss items.
 
 ## Now
 
-- [ ] Define project scope and stack
-- [ ] Set up build, lint, and test tooling
+- [x] Profile README based on public LinkedIn information
+- [ ] Add links to Medium and Dev.to articles
+- [ ] Add GitHub project highlights
 
 ## Next
 
-- [ ] First working version (MVP)
-- [ ] CI pipeline
+- [ ] Automation and compliance write-ups (Power Automate, Sprinto, CrowdStrike)
+- [ ] Certification list and badges
+- [ ] CI check for broken links
 
 ## Later
 
-- [ ] Documentation site
-- [ ] Public release
+- [ ] Portfolio site generated from this content
+- [ ] Notes and guides from the BCA coursework and community talks

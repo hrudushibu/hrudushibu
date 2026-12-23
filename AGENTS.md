@@ -4,7 +4,9 @@ Instructions for AI coding agents working in this repository.
 
 ## Project
 
-hrudushibu. See [README.md](README.md) for an overview. Update the commands below once the stack is chosen.
+hrudushibu is the profile and documentation repository for Hrudu Shibu (System Admin at Axcess.io). Content is mostly Markdown. See [README.md](README.md) for an overview. Update the commands below if a build or site generator is added.
+
+Only publish information that is already public (LinkedIn public profile, company site). Do not add private analytics, contact details, or other people's personal data.
 
 ## Commands
 
